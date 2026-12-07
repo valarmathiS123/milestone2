@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function NotFound(){return <div className="state-box not-found"><p className="eyebrow">404 ERROR</p><h1>Oops, page not found.</h1><p>The page you're looking for doesn't exist.</p><Link to="/" className="btn btn-dark">Back to home</Link></div>}

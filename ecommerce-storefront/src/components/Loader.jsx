@@ -1,0 +1,1 @@
+export default function Loader() { return <div className="state-box"><span className="spinner" /><p>Finding lovely products for you…</p></div>; }

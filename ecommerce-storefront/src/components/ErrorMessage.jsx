@@ -1,0 +1,1 @@
+export default function ErrorMessage({ message, onRetry }) { return <div className="state-box"><div className="state-icon">!</div><h2>Something went wrong</h2><p>{message || 'We could not load products. Please check your connection.'}</p>{onRetry && <button className="btn btn-dark" onClick={onRetry}>Try again</button>}</div>; }
